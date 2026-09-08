@@ -1,13 +1,13 @@
-<h1 align="center">Hello, I'm Thevinu 👋</h1>
+<h1 align="center">Hello, I'm Thevinu</h1>
 
 Electronic and Telecommunication Engineering undergraduate with a strong interest in Robotics, Embedded Systems, and Digital Design.
 Experienced in developing hardware and software solutions, with practical engineering and robotics applications.
 
-🔗 Check out my page: [thevinufernando.github.io](https://thevinufernando.github.io)
+Check out my page: [thevinufernando.github.io](https://thevinufernando.github.io)
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Robotics & Autonomous Systems**
 `ROS2 Jazzy` `Gazebo Simulator` `MuJoCo` `LiDAR Perception` `SLAM` `Sensor Fusion` `PID Tuning`
@@ -29,16 +29,16 @@ Experienced in developing hardware and software solutions, with practical engine
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🤖 [Autonomous Mobile Robot](https://github.com/thevinufernando/leo-floor-cleaning-robot)
-A fully custom autonomous floor cleaning robot built from scratch, combining custom electronics, real-time firmware, and a ROS2 navigation stack with LiDAR-based mapping.
+### [Autonomous Mobile Robot](https://github.com/thevinufernando/leo-floor-cleaning-robot)
+A custom autonomous floor cleaning robot built from scratch, combining custom electronics (PCB Designs), real-time firmware, and a ROS2 navigation stack with LiDAR-based mapping.
 
-### 🔋 [Smart Battery Management System](https://github.com/thevinufernando/leo-floor-cleaning-robot/tree/main/pcb_designs)
-Custom PCB designs for the Leo robot, including a power management board with a smart BMS and an STM32F722-based controller board for sensor fusion and motor driving.
+### [Smart Battery Management System](https://github.com/thevinufernando/leo-floor-cleaning-robot/tree/main/pcb_designs)
+Designed for the floor cleaning robot, a power management board with a smart BMS made with TI BQ7694202PFBR battery management IC controlled by STM32L431CCT6 MCU host.
 
-### 🐭 [Micromouse Robot](https://github.com/thevinufernando/lolita-micromouse)
-A differential-drive micromouse built around an STM32F405, IMU, and ToF sensors, with custom PCBs and firmware for maze-solving navigation.
+### [Micromouse Robot](https://github.com/thevinufernando/lolita-micromouse)
+A differential-drive micromouse built around an STM32F405RGT6, IMU, and ToF sensors, with custom PCBs and firmware for maze-solving navigation.
 
-### 🎧 [Analog Active Noise Cancellation System](https://github.com/thevinufernando/active-noise-cancellation-system)
+### [Analog Active Noise Cancellation System](https://github.com/thevinufernando/active-noise-cancellation-system)
 An entirely analog noise-cancelling circuit that destructively interferes with ambient noise to deliver clean audio through a Class AB amplifier.
