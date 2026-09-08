@@ -1,13 +1,9 @@
 <h1 align="center">Hello, I'm Thevinu 👋</h1>
 
-<p align="center">
-Electronic and Telecommunication Engineering undergraduate with a strong interest in Robotics, Embedded Systems, and Digital Design.<br/>
+Electronic and Telecommunication Engineering undergraduate with a strong interest in Robotics, Embedded Systems, and Digital Design.
 Experienced in developing hardware and software solutions, with practical engineering and robotics applications.
-</p>
 
-<p align="center">
-🔗 Check out my page: <a href="https://thevinufernando.github.io">thevinufernando.github.io</a>
-</p>
+🔗 Check out my page: [thevinufernando.github.io](https://thevinufernando.github.io)
 
 ---
 
