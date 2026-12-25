@@ -4,7 +4,7 @@ An undergraduate in Electronic and Telecommunication Engineering at University o
 
 Driven by a deep curiosity about the underlying principles of technology, I am interested in understanding systems at their lowest levels, like how ROS 2 middleware interfaces with DDS, processor microarchitecture and compiler design built on top of it, and low-level system implementation. I am facinated for optimizing complex systems by investigating their underlying architectures.
 
-Reach me @  [thevinuworks1@gmail.com](https://thevinufernando.github.io)
+Reach me @  [thevinuworks1@gmail.com](mailto:thevinuworks1@gmail.com)
 
 ---
 
