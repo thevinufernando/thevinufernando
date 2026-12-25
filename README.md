@@ -36,6 +36,8 @@ A stack in the literal sense: autonomy at the top, copper at the bottom, and the
       <img src="assets/tech/esp32.svg" alt="ESP32" height="36">
       <img src="assets/tech/freertos.svg" alt="FreeRTOS" height="36">
       <img src="assets/tech/micro-ros.svg" alt="micro-ROS" height="36">
+      <img src="assets/tech/buildroot.svg" alt="Buildroot" height="36">
+      <img src="assets/tech/yocto.svg" alt="Yocto Project" height="36">
     </td>
   </tr>
   <tr>
@@ -49,7 +51,7 @@ A stack in the literal sense: autonomy at the top, copper at the bottom, and the
   <tr>
     <td width="30%"><b>Hardware Design</b><br><sub>Schematic to soldered board</sub></td>
     <td>
-      <img src="assets/tech/altium.svg" alt="Altium Designer (Multilayer &amp; Mixed-Signal PCB Design)" height="36">
+      <img src="assets/tech/altium.svg" alt="Altium Designer" height="36">
       <img src="assets/tech/fusion360.svg" alt="Fusion 360" height="36">
       <img src="assets/tech/ltspice.svg" alt="LTspice" height="36">
       <img src="assets/tech/multisim.svg" alt="Multisim" height="36">
@@ -91,6 +93,9 @@ Multiplier, divider, and matrix multiplier IP blocks in SystemVerilog, each buil
 
 ### [6-DOF Robot Manipulator](https://github.com/thevinufernando/6dof-robot-manipulator)
 A pick-and-place simulation of the YASKAWA Motoman GP7 industrial arm in ROS 2 Jazzy and Gazebo Harmonic, with closed-form inverse kinematics, joint-space and Cartesian trajectory planning, and a Robotiq gripper and wrist camera.
+
+### [CNN-Based Vegetable Classification Model](https://github.com/thevinufernando/cnn-based-vegetable-classification-model)
+An image classifier for 15 vegetable types from 64×64 images, designed with edge devices in mind. It compares a standard CNN and a lightweight depthwise-separable CNN under 100k parameters with fine-tuned MobileNetV2 and EfficientNet-B0 on accuracy, memory, and compute.
 
 ### [Smart Battery Management System](https://github.com/thevinufernando/leo-floor-cleaning-robot/tree/main/pcb_designs)
 Designed for the floor cleaning robot, a power management board with a smart BMS made with TI BQ7694202PFBR battery management IC controlled by STM32L431CCT6 MCU host.
